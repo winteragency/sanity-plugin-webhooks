@@ -3,7 +3,7 @@
 [![Latest Stable Version](https://img.shields.io/npm/v/sanity-plugin-webhooks.svg)](https://www.npmjs.com/package/sanity-plugin-webhooks) [![Weekly Downloads](https://img.shields.io/npm/dw/sanity-plugin-webhooks?style=flat-square)](https://npm-stat.com/charts.html?package=sanity-plugin-webhooks)
 [![License](https://img.shields.io/github/license/winteragency/sanity-plugin-webhooks.svg)](https://github.com/winteragency/sanity-plugin-webhooks) [![Made by Winter](https://img.shields.io/badge/made%20by-Winter-blue.svg)](https://winteragency.se)
 
-> This is a **Sanity Studio v3** plugin.
+> This is a **Sanity Studio v6 and v7** plugin.
 
 ## What is it?
 
